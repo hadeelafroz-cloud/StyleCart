@@ -1,0 +1,100 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f8fafc);
+}
+
+/* Center container */
+.form-container {
+    width: 360px;
+    margin: 90px auto;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+/* Hover lift */
+.form-container:hover {
+    transform: translateY(-5px);
+}
+
+/* Heading */
+.form-container h2 {
+    margin-bottom: 25px;
+    color: #1e3a8a;
+    font-weight: 600;
+}
+
+/* Inputs */
+.form-container input {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 12px 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #f9fafb;
+    transition: all 0.3s ease;
+}
+
+/* Input focus */
+.form-container input:focus {
+    border-color: #2563eb;
+    background: white;
+    box-shadow: 0 0 8px rgba(37, 99, 235, 0.2);
+    transform: scale(1.02);
+}
+
+/* Button */
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+/* Button hover */
+.form-container button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.5);
+}
+
+/* Bottom text */
+.form-container p {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Links */
+.form-container a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+
+/* Optional: subtle divider */
+.form-container hr {
+    margin: 20px 0;
+    border: none;
+    height: 1px;
+    background: #e5e7eb;
+}
